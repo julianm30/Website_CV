@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lian — Portfolio</title>
+
+  <!-- Google Fonts: Space Grotesk para títulos (con carácter, geométrica), Sora para texto (limpia y legible) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Sora:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============================================
+       NAV: pensada como la barra de pestañas de un
+       editor de código (VS Code / IntelliJ). Cada
+       sección de la página = un "archivo abierto".
+       ============================================ -->
+  <header class="editor-bar">
+    <!-- Estos son los puntitos del header-->
+    <div class="editor-bar__brand">
+      <span class="dot dot--red"></span>
+      <span class="dot dot--yellow"></span>
+      <span class="dot dot--green"></span>
+    </div>
+
+    <nav class="tabs" id="tabs">
+      <a href="#hero" class="tab tab--active" data-tab data-i18n="nav-home">Inicio</a>
+      <a href="#sobre-mi" class="tab" data-tab data-i18n="nav-about">Sobre mí</a>
+      <a href="#proyectos" class="tab" data-tab data-i18n="nav-projects">Proyectos</a>
+      <a href="#skills" class="tab" data-tab data-i18n="nav-skills">Skills</a>
+      <a href="#contacto" class="tab" data-tab data-i18n="nav-contact">Contacto</a>
+    </nav>
+
+    <button id="langToggle" class="lang-toggle" type="button" aria-label="Cambiar idioma">EN</button>
+
+    <!-- Botón hamburguesa solo visible en mobile -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ============================================
+        HERO: el "archivo" que está abierto por
+        defecto. Simula código que se tipea solo.
+        ============================================ -->
+    <section id="hero" class="hero">
+      <div class="hero__code">
+        <pre><code><span class="tk-key">const</span> <span class="tk-var">lian</span> = {
+  <span class="tk-prop" data-i18n="code-role-key">rol</span>: <span class="tk-str">"</span><span class="tk-str" data-i18n="code-role-value">Desarrollador Java</span><span class="tk-str">"</span>,
+  <span class="tk-prop" data-i18n="code-focus-key">enfoque</span>: <span class="tk-str">"</span><span class="tk-str" data-i18n="code-focus-value">apps de escritorio & backend</span><span class="tk-str">"</span>,
+  <span class="tk-prop" data-i18n="code-status-key">estado</span>: <span class="tk-str">"</span><span id="typedText"></span><span class="cursor">|</span><span class="tk-str">"</span>
+};</code></pre>
+      </div>
+
+      <h1 class="hero__title">
+        <span id="heroName" data-i18n="hero-title">Hola, soy Julian.</span>
+        <svg id="heroScribble" class="hero__scribble" viewBox="0 0 180 20" preserveAspectRatio="none"
+          aria-hidden="true">
+          <path d="M2 10 Q 45 0, 90 10 T 178 10" fill="none" stroke="var(--coral)" stroke-width="4"
+            stroke-linecap="round" />
+        </svg>
+      </h1>
+      <p class="hero__subtitle" data-i18n="hero-subtitle">
+        Construyo aplicaciones en Java — de menús interactivos en consola a interfaces
+        de escritorio con Swing y persistencia de datos.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#proyectos" class="btn btn--primary" data-i18n="hero-projects">Ver proyectos</a>
+        <a href="#contacto" class="btn btn--ghost" data-i18n="hero-contact">Contáctame</a>
+      </div>
+    </section>
+
+    <!-- ============================================
+        SOBRE MÍ
+        ============================================ -->
+    <section id="sobre-mi" class="section reveal">
+      <span class="section__eyebrow" data-i18n="about-eyebrow">// sobre_mi</span>
+      <h2 class="section__title" data-i18n="about-title">Quién soy</h2>
+      <div class="about">
+        <div class="about">
+
+          <!-- ============================================
+              Foto
+          ============================================ -->
+          <div class="about__photo">
+            <img src="c:\Users\julia\Downloads\CV_Photo.jpeg" alt="Foto de Julian">
+          </div>
+
+          <!-- ============================================
+            Text
+          ============================================ -->
+          <div class="about__text">
+            <p data-i18n="about-text">
+              Estoy aprendiendo y construyendo con Java, moviéndome entre ejercicios
+              estructurados y proyectos aplicados: desde lógica de consola hasta
+              interfaces gráficas conectadas a bases de datos.
+            </p>
+          </div>
+          <div class="about__facts">
+            <div class="fact-card fact-card--violet">
+              <span class="fact-card__num">Java</span>
+              <span class="fact-card__label" data-i18n="fact-language">Lenguaje principal</span>
+            </div>
+            <div class="fact-card fact-card--coral">
+              <span class="fact-card__num">Swing</span>
+              <span class="fact-card__label" data-i18n="fact-gui">GUIs de escritorio</span>
+            </div>
+            <div class="fact-card fact-card--mint">
+              <span class="fact-card__num">JPA</span>
+              <span class="fact-card__label" data-i18n="fact-data">Persistencia de datos</span>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PROYECTOS: tarjetas con acento de color
+         rotando entre los 3 colores de marca.
+         ============================================ -->
+    <section id="proyectos" class="section reveal">
+      <span class="section__eyebrow" data-i18n="projects-eyebrow">// proyectos</span>
+      <h2 class="section__title" data-i18n="projects-title">Cosas que construí</h2>
+
+      <div class="projects-grid">
+
+        <!-- ✏️ EDITAR: cada tarjeta sigue el patrón problema → solución → resultado.
+             No es solo "qué es", sino "qué resolvía" y "qué aprendiste/lograste". -->
+        <article class="project-card project-card--violet">
+          <div class="project-card__header">
+            <span class="project-card__tag">Java · Swing · JPA</span>
+          </div>
+          <h3>BotanicApp</h3>
+          <p class="project-card__problem" data-i18n="project-botanic-problem">
+            <strong>El problema:</strong> consultar especies botánicas desde una base
+            de datos era lento y poco visual para el usuario final.
+          </p>
+          <p data-i18n="project-botanic-description">Construí una interfaz de escritorio con Swing que carga los datos vía
+            persistencia JPA y los muestra en una tabla filtrable.</p>
+          <p class="project-card__outcome" data-i18n="project-botanic-outcome">
+            → Aprendí a separar la capa de UI de la capa de datos y a limpiar
+            código heredado sin romper funcionalidad.
+          </p>
+          <div class="project-card__links">
+            <a href="#" class="link-btn" data-i18n="link-code">Código ↗</a>
+            <a href="#" class="link-btn">Demo ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card project-card--coral">
+          <div class="project-card__header">
+            <span class="project-card__tag">Java · POO</span>
+          </div>
+          <h3>Gestor de Temperaturas</h3>
+          <p class="project-card__problem" data-i18n="project-temp-problem">
+            <strong>El problema:</strong> registrar y analizar temperaturas de todo
+            un año a mano es propenso a errores de fecha y datos faltantes.
+          </p>
+          <p data-i18n="project-temp-description">Diseñé una matriz de 12×31 con un valor centinela para datos faltantes,
+            más un menú interactivo con validación de calendario (incluye años bisiestos).</p>
+          <p class="project-card__outcome" data-i18n="project-temp-outcome">
+            → Practiqué manejo robusto de errores con try-catch y diseño de
+            estructuras de datos a medida.
+          </p>
+          <div class="project-card__links">
+            <a href="#" class="link-btn" data-i18n="link-code">Código ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card project-card--mint">
+          <div class="project-card__header">
+            <span class="project-card__tag" data-i18n="project-next-tag">Próximamente</span>
+          </div>
+          <h3 data-i18n="project-next-title">Tu próximo proyecto</h3>
+          <p class="project-card__problem" data-i18n="project-next-problem">
+            <strong>El problema:</strong> describí acá qué necesidad real resolvía.
+          </p>
+          <p data-i18n="project-next-description">Esta tarjeta es una plantilla. Copiá el bloque &lt;article&gt; de
+            arriba y pegalo acá para agregar un proyecto nuevo.</p>
+          <p class="project-card__outcome" data-i18n="project-next-outcome">
+            → Cerrá siempre con qué aprendiste o lograste, no solo qué hiciste.
+          </p>
+          <div class="project-card__links">
+            <a href="#" class="link-btn" data-i18n="link-code">Código ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         SKILLS: pills agrupadas por categoría
+         ============================================ -->
+    <section id="skills" class="section reveal">
+      <span class="section__eyebrow">// skills</span>
+      <h2 class="section__title" data-i18n="skills-title">Con qué trabajo</h2>
+
+      <div class="skills-group">
+        <h4 class="skills-group__title" data-i18n="skills-languages">Lenguajes</h4>
+        <div class="pills">
+          <span class="pill pill--violet">Java</span>
+          <span class="pill pill--violet">SQL</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <h4 class="skills-group__title" data-i18n="skills-frameworks">Frameworks & Librerías</h4>
+        <div class="pills">
+          <span class="pill pill--coral">Swing</span>
+          <span class="pill pill--coral">JPA / Hibernate</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <h4 class="skills-group__title" data-i18n="skills-tools">Herramientas</h4>
+        <div class="pills">
+          <span class="pill pill--mint">Git</span>
+          <span class="pill pill--mint">IntelliJ IDEA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACTO
+         ============================================ -->
+    <section id="contacto" class="section reveal section--contact">
+      <span class="section__eyebrow" data-i18n="contact-eyebrow">// contacto</span>
+      <h2 class="section__title" data-i18n="contact-title">Hablemos</h2>
+      <p class="contact__text" data-i18n="contact-text">
+        Abierto a oportunidades, colaboraciones o simplemente charlar de código.
+      </p>
+      <div class="contact__links">
+        <!-- ✏️ EDITAR: poné tus links reales -->
+        <a href="mailto:julian.montes.e@gmail.com" class="btn btn--primary" data-i18n="contact-email">Escribime</a>
+        <a href="https://linkedin.com/in/julián-montes-espinosa-38791824a" class="btn btn--ghost" target="_blank"
+          rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/tu-usuario" class="btn btn--ghost">GitHub ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer-text">Hecho a mano por Lian, con HTML, CSS y JS puro.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
