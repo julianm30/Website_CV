@@ -116,3 +116,6 @@ tabs.forEach((tab) => {
   });
 });
 
+
+cambiarIdioma(idiomaActual);
+

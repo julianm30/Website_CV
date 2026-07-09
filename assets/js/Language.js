@@ -157,4 +157,3 @@ if (langToggle) {
     });
 }
 
-cambiarIdioma(idiomaActual);
