@@ -12,7 +12,7 @@
     href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Sora:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 
 <body>
@@ -34,6 +34,7 @@
       <a href="#hero" class="tab tab--active" data-tab data-i18n="nav-home">Inicio</a>
       <a href="#sobre-mi" class="tab" data-tab data-i18n="nav-about">Sobre mí</a>
       <a href="#proyectos" class="tab" data-tab data-i18n="nav-projects">Proyectos</a>
+      <a href="#experiencia" class="tab" data-tab data-i18n="nav-experience">Experiencia</a>
       <a href="#skills" class="tab" data-tab data-i18n="nav-skills">Skills</a>
       <a href="#contacto" class="tab" data-tab data-i18n="nav-contact">Contacto</a>
     </nav>
@@ -87,40 +88,39 @@
       <span class="section__eyebrow" data-i18n="about-eyebrow">// sobre_mi</span>
       <h2 class="section__title" data-i18n="about-title">Quién soy</h2>
       <div class="about">
-        <div class="about">
 
-          <!-- ============================================
-              Foto
-          ============================================ -->
-          <div class="about__photo">
-            <img src="C:\Users\julia\Documents\Portfolio\assets\img\CV_Photo.jpeg" alt="Foto de Julian">
-          </div>
+        <!-- ============================================
+            Foto
+        ============================================ -->
+        <div class="about__photo">
+          <img src="images/foto.jpg" alt="Foto de Julian">
+        </div>
 
-          <!-- ============================================
-            Text
-          ============================================ -->
-          <div class="about__text">
-            <p data-i18n="about-text">
-              Estoy aprendiendo y construyendo con Java, moviéndome entre ejercicios
-              estructurados y proyectos aplicados: desde lógica de consola hasta
-              interfaces gráficas conectadas a bases de datos.
-            </p>
+        <!-- ============================================
+          Text
+        ============================================ -->
+        <div class="about__text">
+          <p data-i18n="about-text">
+            Estoy aprendiendo y construyendo con Java, moviéndome entre ejercicios
+            estructurados y proyectos aplicados: desde lógica de consola hasta
+            interfaces gráficas conectadas a bases de datos.
+          </p>
+        </div>
+        <div class="about__facts">
+          <div class="fact-card fact-card--violet">
+            <span class="fact-card__num">Java</span>
+            <span class="fact-card__label" data-i18n="fact-language">Lenguaje principal</span>
           </div>
-          <div class="about__facts">
-            <div class="fact-card fact-card--violet">
-              <span class="fact-card__num">Java</span>
-              <span class="fact-card__label" data-i18n="fact-language">Lenguaje principal</span>
-            </div>
-            <div class="fact-card fact-card--coral">
-              <span class="fact-card__num">Swing</span>
-              <span class="fact-card__label" data-i18n="fact-gui">GUIs de escritorio</span>
-            </div>
-            <div class="fact-card fact-card--mint">
-              <span class="fact-card__num">JPA</span>
-              <span class="fact-card__label" data-i18n="fact-data">Persistencia de datos</span>
-            </div>
+          <div class="fact-card fact-card--coral">
+            <span class="fact-card__num">Swing</span>
+            <span class="fact-card__label" data-i18n="fact-gui">GUIs de escritorio</span>
+          </div>
+          <div class="fact-card fact-card--mint">
+            <span class="fact-card__num">JPA</span>
+            <span class="fact-card__label" data-i18n="fact-data">Persistencia de datos</span>
           </div>
         </div>
+      </div>
     </section>
 
     <!-- ============================================
@@ -144,7 +144,8 @@
             <strong>El problema:</strong> consultar especies botánicas desde una base
             de datos era lento y poco visual para el usuario final.
           </p>
-          <p data-i18n="project-botanic-description">Construí una interfaz de escritorio con Swing que carga los datos vía
+          <p data-i18n="project-botanic-description">Construí una interfaz de escritorio con Swing que carga los datos
+            vía
             persistencia JPA y los muestra en una tabla filtrable.</p>
           <p class="project-card__outcome" data-i18n="project-botanic-outcome">
             → Aprendí a separar la capa de UI de la capa de datos y a limpiar
@@ -165,7 +166,8 @@
             <strong>El problema:</strong> registrar y analizar temperaturas de todo
             un año a mano es propenso a errores de fecha y datos faltantes.
           </p>
-          <p data-i18n="project-temp-description">Diseñé una matriz de 12×31 con un valor centinela para datos faltantes,
+          <p data-i18n="project-temp-description">Diseñé una matriz de 12×31 con un valor centinela para datos
+            faltantes,
             más un menú interactivo con validación de calendario (incluye años bisiestos).</p>
           <p class="project-card__outcome" data-i18n="project-temp-outcome">
             → Practiqué manejo robusto de errores con try-catch y diseño de
@@ -191,6 +193,61 @@
           </p>
           <div class="project-card__links">
             <a href="#" class="link-btn" data-i18n="link-code">Código ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         Experiencia
+         ============================================ -->
+
+    <section id="experiencia" class="section reveal">
+      <span class="section__eyebrow" data-i18n="experience-eyebrow">// experiencia</span>
+      <h2 class="section__title" data-i18n="experience-title">Experiencia</h2>
+
+      <div class="experience-list">
+
+        <article class="experience-card experience-card--violet">
+          <div class="experience-card__header">
+            <div>
+              <h3 data-i18n="exp-braahmam-role">Becario de desarrollo web</h3>
+              <p class="experience-card__company">Braahmam International <span class="experience-card__contract"
+                  data-i18n="exp-contract">· Contrato de formación</span></p>
+            </div>
+            <span class="experience-card__dates" data-i18n="exp-braahmam-dates">jul. 2026 – actualidad</span>
+          </div>
+          <p class="experience-card__location">Gorey, Condado de Wexford, Irlanda · <span
+              data-i18n="exp-onsite">Presencial</span></p>
+          <p class="experience-card__desc" data-i18n="exp-braahmam-desc">
+            [Completar: tareas y tecnologías específicas de esta beca.]
+          </p>
+          <div class="pills">
+            <span class="pill pill--violet">Trabajo en equipo</span>
+            <span class="pill pill--violet">JSON</span>
+            <span class="pill pill--violet" data-i18n="exp-placeholder-tag">[completar]</span>
+          </div>
+        </article>
+
+        <article class="experience-card experience-card--coral">
+          <div class="experience-card__header">
+            <div>
+              <h3 data-i18n="exp-rocfashion-role">Becario de desarrollo web</h3>
+              <p class="experience-card__company">ROCFASHION S.L. <span class="experience-card__contract"
+                  data-i18n="exp-contract">· Contrato de formación</span></p>
+            </div>
+            <span class="experience-card__dates" data-i18n="exp-rocfashion-dates">may. 2026 · 1 mes</span>
+          </div>
+          <p class="experience-card__location">Marbella, Andalucía, España · <span
+              data-i18n="exp-onsite">Presencial</span></p>
+          <p class="experience-card__desc" data-i18n="exp-rocfashion-desc">
+            [Completar: tareas y tecnologías específicas de esta beca.]
+          </p>
+          <div class="pills">
+            <span class="pill pill--coral">Trabajo en equipo</span>
+            <span class="pill pill--coral">JSON</span>
+            <span class="pill pill--coral" data-i18n="exp-placeholder-tag">[completar]</span>
           </div>
         </article>
 
@@ -243,7 +300,8 @@
         <a href="mailto:julian.montes.e@gmail.com" class="btn btn--primary" data-i18n="contact-email">Escribime</a>
         <a href="https://linkedin.com/in/julián-montes-espinosa-38791824a" class="btn btn--ghost" target="_blank"
           rel="noopener noreferrer">LinkedIn ↗</a>
-        <a href="https://github.com/tu-usuario" class="btn btn--ghost">GitHub ↗</a>
+        <a href="https://github.com/julianm30" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">GitHub
+          ↗</a>
       </div>
     </section>
 
@@ -253,7 +311,7 @@
     <p data-i18n="footer-text">Hecho a mano por Lian, con HTML, CSS y JS puro.</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="assets/script.js"></script>
 </body>
 
 </html>
