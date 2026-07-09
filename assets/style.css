@@ -366,6 +366,72 @@ animation: draw 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) 0.6s forwards;
 .link-btn:hover { text-decoration: underline; }
 
 /* ============================================================
+    EXPERIENCIA
+   ============================================================ */
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.experience-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-left: 4px solid transparent;
+  border-radius: var(--radius);
+  padding: 26px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.experience-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(26,21,35,0.08);
+}
+
+.experience-card--violet { border-left-color: var(--violet); }
+.experience-card--coral { border-left-color: var(--coral); }
+.experience-card--mint { border-left-color: var(--mint); }
+
+.experience-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.experience-card__header h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+.experience-card__company {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.experience-card__contract { font-weight: 400; }
+
+.experience-card__dates {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.experience-card__location {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin: 6px 0 12px;
+}
+
+.experience-card__desc {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+/* ============================================================
   SKILLS
    ============================================================ */
 .skills-group { margin-bottom: 26px; }
