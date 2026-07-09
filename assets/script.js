@@ -137,7 +137,7 @@ const traducciones = {
     "hero-contact": "Contáctame",
     "about-eyebrow": "// sobre_mi",
     "about-title": "Quién soy",
-    "about-text": "Estoy aprendiendo y construyendo con Java, moviéndome entre ejercicios estructurados y proyectos aplicados: desde lógica de consola hasta interfaces gráficas conectadas a bases de datos.",
+    "about-text": "Soy un Desarrollador Backend Junior que actualmente cursa DAW. Combino una sólida base técnica en ecosistemas web (Java, JS, SQL) con la adaptabilidad y visión global que me ha dado vivir y trabajar en Alemania e Irlanda. Me desenvuelvo con facilidad en entornos multiculturales y estoy enfocado en el aprendizaje continuo, especialmente en arquitecturas de servidor y desarrollo de APIs.",
     "fact-language": "Lenguaje principal",
     "fact-gui": "GUIs de escritorio",
     "fact-data": "Persistencia de datos",
@@ -176,8 +176,7 @@ const traducciones = {
     "contact-eyebrow": "// contacto",
     "contact-title": "Hablemos",
     "contact-text": "Abierto a oportunidades, colaboraciones o simplemente charlar de código.",
-    "contact-email": "Escribime",
-    "footer-text": "© 2026 Julián Montes Espinosa"
+    "contact-email": "Escríbime",
   },
   en: {
     "nav-home": "Home",
@@ -196,7 +195,7 @@ const traducciones = {
     "hero-contact": "Contact me",
     "about-eyebrow": "// about_me",
     "about-title": "About me",
-    "about-text": "I'm learning and building with Java, moving between structured exercises and applied projects: from console logic to graphical interfaces connected to databases.",
+    "about-text": "I'm a Junior Backend Developer currently pursuing my degree in Web Application Development. I pair a strong technical foundation in web technologies (Java, JS, SQL) with the adaptability and global mindset I've developed while living and working in Germany and Irland. I navigate multicultural environments with ease and am driven by continuous learning, with a special focus on server-side architectures and API development.",
     "fact-language": "Main language",
     "fact-gui": "Desktop GUIs",
     "fact-data": "Data persistence",
@@ -235,8 +234,7 @@ const traducciones = {
     "contact-eyebrow": "// contact",
     "contact-title": "Let's talk",
     "contact-text": "Open to opportunities, collaborations, or simply chatting about code.",
-    "contact-email": "Email me",
-    "footer-text": "© 2026 Julián Montes Espinosa"
+    "contact-email": "Write me",
   }
 };
 
