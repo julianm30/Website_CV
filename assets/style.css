@@ -480,6 +480,8 @@ animation: draw 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) 0.6s forwards;
   padding: 30px 24px 50px;
   font-size: 0.85rem;
   color: var(--ink-soft);
+  border-top: 1px solid var(--border);
+  margin-top: 20px;
 }
 
 /* ============================================================

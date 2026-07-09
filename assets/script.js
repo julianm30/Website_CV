@@ -177,7 +177,7 @@ const traducciones = {
     "contact-title": "Hablemos",
     "contact-text": "Abierto a oportunidades, colaboraciones o simplemente charlar de código.",
     "contact-email": "Escribime",
-    "footer-text": "Hecho a mano por Lian, con HTML, CSS y JS puro."
+    "footer-text": "© 2026 Julián Montes Espinosa"
   },
   en: {
     "nav-home": "Home",
@@ -236,7 +236,7 @@ const traducciones = {
     "contact-title": "Let's talk",
     "contact-text": "Open to opportunities, collaborations, or simply chatting about code.",
     "contact-email": "Email me",
-    "footer-text": "Handmade by Lian with plain HTML, CSS, and JS."
+    "footer-text": "© 2026 Julián Montes Espinosa"
   }
 };
 
